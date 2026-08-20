@@ -1,0 +1,39 @@
+.root {
+    -fx-font-family: "System";
+    -fx-background-color: #fbfaf7;
+}
+.composer-header { -fx-background-color: #173f38; }
+.composer-title { -fx-font-size: 25px; -fx-font-weight: 800; -fx-text-fill: #fffaf0; }
+.composer-subtitle { -fx-font-size: 12px; -fx-text-fill: #b7cbc5; }
+.composer-body { -fx-background-color: #fbfaf7; }
+.field-label { -fx-font-size: 10px; -fx-font-weight: 800; -fx-text-fill: #81786b; }
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #dcd7cd;
+    -fx-border-radius: 8;
+    -fx-font-size: 14px;
+    -fx-padding: 11 12;
+}
+.text-field:focused { -fx-border-color: #2d7669; -fx-border-width: 1.5; }
+.html-editor { -fx-border-color: #dcd7cd; -fx-border-radius: 8; }
+.composer-footer { -fx-background-color: #f1eee7; -fx-border-color: #ded9cf transparent transparent transparent; }
+.send-button {
+    -fx-background-color: #1f665b;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-font-weight: 800;
+    -fx-padding: 11 18;
+    -fx-text-fill: white;
+}
+.send-button:hover { -fx-background-color: #174f47; }
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #cfc8bc;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 10 16;
+    -fx-text-fill: #655e54;
+}
+.secondary-button:hover { -fx-background-color: #e7e2d8; }
+.error-label { -fx-font-size: 11px; -fx-text-fill: #b64b46; }

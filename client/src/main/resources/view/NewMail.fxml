@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.web.HTMLEditor?>
+
+<BorderPane prefHeight="620.0" prefWidth="820.0" stylesheets="@../css/NewMail.css"
+            xmlns="http://javafx.com/javafx/22.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.NewMailController">
+    <top>
+        <VBox spacing="4.0" styleClass="composer-header">
+            <padding><Insets bottom="20.0" left="28.0" right="28.0" top="24.0" /></padding>
+            <Label styleClass="composer-title" text="New message" />
+            <Label styleClass="composer-subtitle" text="Write to one or more registered Postbox users." />
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="8.0" styleClass="composer-body">
+            <padding><Insets bottom="18.0" left="28.0" right="28.0" top="18.0" /></padding>
+            <Label styleClass="field-label" text="TO" />
+            <TextField fx:id="recipient" promptText="name@example.com, another@example.com" />
+            <Label fx:id="recipient_error" styleClass="error-label" visible="false" wrapText="true" />
+            <Label styleClass="field-label" text="SUBJECT" />
+            <TextField fx:id="subject" promptText="What is this message about?" />
+            <Label fx:id="error_subject" styleClass="error-label" visible="false" />
+            <Label styleClass="field-label" text="MESSAGE" />
+            <HTMLEditor fx:id="messageEditor" prefHeight="300.0" VBox.vgrow="ALWAYS" />
+            <Label fx:id="mail_error" styleClass="error-label" wrapText="true" />
+        </VBox>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10.0" styleClass="composer-footer">
+            <padding><Insets bottom="20.0" left="28.0" right="28.0" top="16.0" /></padding>
+            <Button onAction="#Cancel" styleClass="secondary-button" text="Discard" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button fx:id="Send" defaultButton="true" onAction="#handleSend"
+                    styleClass="send-button" text="Send message  →" />
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="LoginMainPane" prefHeight="620.0" prefWidth="980.0"
+            stylesheets="@../css/Login.css" xmlns="http://javafx.com/javafx/22.0.1"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.LoginController">
+    <HBox styleClass="login-shell" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+          AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <VBox prefWidth="420.0" spacing="18.0" styleClass="brand-panel">
+            <padding><Insets bottom="56.0" left="52.0" right="52.0" top="56.0" /></padding>
+            <Label styleClass="brand-mark" text="P" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Label styleClass="brand-name" text="Postbox" />
+            <Label styleClass="brand-copy" text="A small networked mail system, built to explore sockets, concurrency and client–server communication." wrapText="true" />
+            <Label styleClass="course-label" text="NETWORK PROGRAMMING · PROG 3" />
+        </VBox>
+        <StackPane HBox.hgrow="ALWAYS" styleClass="form-panel">
+            <VBox maxWidth="380.0" spacing="16.0" styleClass="login-card">
+                <Label styleClass="eyebrow" text="WELCOME BACK" />
+                <Label styleClass="login-title" text="Open your mailbox" />
+                <Label styleClass="login-subtitle" text="Use one of the addresses registered on the server." wrapText="true" />
+                <Label styleClass="field-label" text="EMAIL ADDRESS" />
+                <TextField fx:id="UsernameField" onAction="#handleLoginAction" promptText="name@example.com" />
+                <Label fx:id="MessageLabel" styleClass="error-label" visible="false" wrapText="true" />
+                <Button fx:id="LoginButton" defaultButton="true" onAction="#handleLoginAction"
+                        maxWidth="1.7976931348623157E308" styleClass="primary-button" text="Continue" />
+                <Button fx:id="ExitButton" onAction="#handleExitAction"
+                        maxWidth="1.7976931348623157E308" styleClass="quiet-button" text="Close application" />
+            </VBox>
+        </StackPane>
+    </HBox>
+</AnchorPane>

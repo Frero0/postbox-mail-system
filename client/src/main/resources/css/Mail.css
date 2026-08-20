@@ -1,0 +1,26 @@
+#MailPane {
+    -fx-background-color: #fffdfa;
+    -fx-background-radius: 10;
+    -fx-border-color: #dfdcd3;
+    -fx-border-radius: 10;
+    -fx-padding: 12 14;
+}
+#MailPane:hover {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b9c9c3;
+    -fx-effect: dropshadow(gaussian, rgba(30,55,48,0.08), 12, 0, 0, 3);
+}
+.mail-sender { -fx-font-size: 13px; -fx-font-weight: 700; -fx-text-fill: #26332f; }
+.mail-date { -fx-font-size: 10px; -fx-text-fill: #929894; }
+.mail-subject { -fx-font-size: 14px; -fx-text-fill: #46504c; }
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 7;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-min-height: 32;
+    -fx-min-width: 35;
+    -fx-text-fill: #56625e;
+}
+.icon-button:hover { -fx-background-color: #edf2ef; -fx-text-fill: #1f665b; }
+.danger-icon:hover { -fx-background-color: #fae9e7; -fx-text-fill: #b64b46; }

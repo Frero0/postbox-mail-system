@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane fx:id="MainViewAnchorPane" prefHeight="760.0" prefWidth="1120.0"
+            stylesheets="@../css/MainView.css" xmlns="http://javafx.com/javafx/22.0.1"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.MainViewController">
+    <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <top>
+            <HBox alignment="CENTER_LEFT" spacing="14.0" styleClass="server-header">
+                <padding><Insets bottom="20.0" left="28.0" right="28.0" top="20.0" /></padding>
+                <Label styleClass="server-mark" text="P" />
+                <VBox spacing="2.0">
+                    <Label styleClass="server-title" text="Postbox Server" />
+                    <Label styleClass="server-subtitle" text="Network services and delivery monitor" />
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Circle radius="6.0" styleClass="online-dot" />
+                <Label styleClass="online-label" text="SERVICES ONLINE" />
+            </HBox>
+        </top>
+        <center>
+            <VBox spacing="18.0" styleClass="dashboard">
+                <padding><Insets bottom="26.0" left="28.0" right="28.0" top="24.0" /></padding>
+                <HBox spacing="18.0" VBox.vgrow="ALWAYS">
+                    <VBox spacing="10.0" styleClass="data-panel" HBox.hgrow="ALWAYS">
+                        <Label styleClass="panel-eyebrow" text="LIVE CONNECTIONS" />
+                        <Label styleClass="panel-title" text="Online users" />
+                        <ListView fx:id="LoggedUserListView" VBox.vgrow="ALWAYS" />
+                    </VBox>
+                    <VBox spacing="10.0" styleClass="data-panel" HBox.hgrow="ALWAYS">
+                        <Label styleClass="panel-eyebrow" text="DIRECTORY" />
+                        <Label styleClass="panel-title" text="Registered addresses" />
+                        <ListView fx:id="AvailableMailListView" VBox.vgrow="ALWAYS" />
+                    </VBox>
+                </HBox>
+                <VBox minHeight="230.0" spacing="10.0" styleClass="console-panel">
+                    <Label styleClass="panel-eyebrow" text="EVENT STREAM" />
+                    <Label styleClass="panel-title" text="Server activity" />
+                    <TextArea fx:id="ConsoleTextArea" editable="false" wrapText="true" VBox.vgrow="ALWAYS" />
+                </VBox>
+            </VBox>
+        </center>
+    </BorderPane>
+</AnchorPane>

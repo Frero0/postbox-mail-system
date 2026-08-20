@@ -1,0 +1,33 @@
+# Maven and Java
+target/
+**/target/
+*.class
+
+# Runtime state
+client/session/
+client/inbox/
+server/data/inbox/
+**/log.txt
+**/error_log.txt
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+*.ipr
+*.iws
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.ser
+
+ClientMail/error_log.txt
+ClientMail/log.txt

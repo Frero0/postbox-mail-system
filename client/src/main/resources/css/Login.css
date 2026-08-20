@@ -1,0 +1,53 @@
+.root {
+    -fx-font-family: "System";
+    -fx-background-color: #f5f2eb;
+}
+.login-shell { -fx-background-color: #f5f2eb; }
+.brand-panel {
+    -fx-background-color: linear-gradient(to bottom right, #173f38, #0f2926);
+}
+.brand-mark {
+    -fx-alignment: center;
+    -fx-background-color: #f5c86a;
+    -fx-background-radius: 18;
+    -fx-font-size: 25px;
+    -fx-font-weight: 800;
+    -fx-min-height: 54;
+    -fx-min-width: 54;
+    -fx-text-fill: #173f38;
+}
+.brand-name { -fx-font-size: 42px; -fx-font-weight: 800; -fx-text-fill: #fffaf0; }
+.brand-copy { -fx-font-size: 17px; -fx-line-spacing: 5px; -fx-text-fill: #c9d7d3; }
+.course-label { -fx-font-size: 11px; -fx-font-weight: 700; -fx-text-fill: #f5c86a; }
+.form-panel { -fx-padding: 48; }
+.login-card { -fx-padding: 38; -fx-background-color: white; -fx-background-radius: 18; }
+.eyebrow, .field-label { -fx-font-size: 11px; -fx-font-weight: 800; -fx-text-fill: #8a7f70; }
+.login-title { -fx-font-size: 30px; -fx-font-weight: 800; -fx-text-fill: #1c2926; }
+.login-subtitle { -fx-font-size: 14px; -fx-text-fill: #6c746f; }
+.text-field {
+    -fx-background-color: #f8f7f3;
+    -fx-background-radius: 9;
+    -fx-border-color: #ddd8cd;
+    -fx-border-radius: 9;
+    -fx-font-size: 15px;
+    -fx-padding: 13 14;
+}
+.text-field:focused { -fx-border-color: #2d7669; -fx-border-width: 1.5; }
+.primary-button {
+    -fx-background-color: #1f665b;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-padding: 13;
+    -fx-text-fill: white;
+}
+.primary-button:hover { -fx-background-color: #174f47; }
+.quiet-button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-padding: 9;
+    -fx-text-fill: #6c746f;
+}
+.quiet-button:hover { -fx-text-fill: #1c2926; }
+.error-label { -fx-font-size: 12px; -fx-text-fill: #b64b46; }

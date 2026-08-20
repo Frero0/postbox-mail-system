@@ -1,0 +1,77 @@
+.root {
+    -fx-font-family: "System";
+    -fx-background-color: #f6f4ef;
+}
+.sidebar {
+    -fx-background-color: #173f38;
+    -fx-border-color: transparent rgba(255,255,255,0.08) transparent transparent;
+}
+.wordmark-row { -fx-padding: 0 0 18 0; }
+.wordmark-icon {
+    -fx-alignment: center;
+    -fx-background-color: #f5c86a;
+    -fx-background-radius: 11;
+    -fx-font-size: 17px;
+    -fx-font-weight: 800;
+    -fx-min-height: 36;
+    -fx-min-width: 36;
+    -fx-text-fill: #173f38;
+}
+.wordmark { -fx-font-size: 23px; -fx-font-weight: 800; -fx-text-fill: #fffaf0; }
+.user-card { -fx-background-color: rgba(255,255,255,0.08); -fx-background-radius: 10; -fx-padding: 12; }
+#statusCircle { -fx-fill: #65d6a7; }
+.user-caption, .section-caption { -fx-font-size: 9px; -fx-font-weight: 800; -fx-text-fill: #9ab5ae; }
+.user-email { -fx-font-size: 12px; -fx-text-fill: #eef5f2; }
+.section-caption { -fx-padding: 16 8 3 8; }
+.button { -fx-cursor: hand; -fx-focus-traversable: false; }
+.compose-button {
+    -fx-background-color: #f5c86a;
+    -fx-background-radius: 9;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-padding: 13 16;
+    -fx-text-fill: #173f38;
+}
+.compose-button:hover { -fx-background-color: #ffda86; }
+.nav-button, .quit-button {
+    -fx-alignment: center-left;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 11 13;
+    -fx-text-fill: #d9e5e1;
+}
+.nav-button:hover { -fx-background-color: rgba(255,255,255,0.09); -fx-text-fill: white; }
+.quit-button { -fx-text-fill: #e9aaa6; }
+.quit-button:hover { -fx-background-color: rgba(194,79,73,0.18); -fx-text-fill: #ffc0bc; }
+.content-area { -fx-background-color: #f6f4ef; }
+.content-header { -fx-padding: 26 28 18 28; -fx-border-color: transparent transparent #dedbd2 transparent; }
+.page-title { -fx-font-size: 29px; -fx-font-weight: 800; -fx-text-fill: #1d2b27; }
+.page-subtitle { -fx-font-size: 12px; -fx-text-fill: #7a817d; }
+.mail-scroll, .mail-scroll > .viewport { -fx-background-color: transparent; }
+.mail-list { -fx-background-color: transparent; }
+.empty-state {
+    -fx-alignment: center;
+    -fx-font-size: 15px;
+    -fx-max-width: 330;
+    -fx-text-alignment: center;
+    -fx-text-fill: #8a908d;
+}
+.message-detail { -fx-background-color: #fffdfa; }
+.back-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 13px;
+    -fx-padding: 6 0;
+    -fx-text-fill: #287469;
+}
+.detail-subject { -fx-font-size: 25px; -fx-font-weight: 800; -fx-text-fill: #1d2b27; }
+.detail-label { -fx-font-size: 11px; -fx-font-weight: 800; -fx-text-fill: #929894; }
+.detail-value { -fx-font-size: 13px; -fx-text-fill: #3b4642; }
+.detail-date { -fx-font-size: 12px; -fx-text-fill: #7a817d; }
+.recipient-list { -fx-background-color: transparent; -fx-border-color: transparent; }
+.recipient-list .list-cell { -fx-background-color: transparent; -fx-padding: 2 4; -fx-text-fill: #3b4642; }
+.status-bar { -fx-background-color: #fffdfa; -fx-border-color: #dedbd2 transparent transparent transparent; }
+#ConnectionStatusSemaphore { -fx-fill: #a9afa9; }
+.status-text { -fx-font-size: 11px; -fx-font-weight: 700; -fx-text-fill: #4e5955; }
+.status-note { -fx-font-size: 10px; -fx-text-fill: #989d99; }
